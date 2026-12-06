@@ -138,6 +138,7 @@ This repository contains the LeetCode problems I've solved while learning Data S
 | [0068-text-justification](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0068-text-justification) |
 | [0179-largest-number](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0179-largest-number) |
 | [0242-valid-anagram](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0242-valid-anagram) |
+| [0316-remove-duplicate-letters](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0771-jewels-and-stones) |
@@ -154,6 +155,7 @@ This repository contains the LeetCode problems I've solved while learning Data S
 | ------- |
 | [0020-valid-parentheses](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
+| [0316-remove-duplicate-letters](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -249,6 +251,7 @@ This repository contains the LeetCode problems I've solved while learning Data S
 ## Monotonic Stack
 |  |
 | ------- |
+| [0316-remove-duplicate-letters](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Greedy
 |  |
@@ -256,6 +259,7 @@ This repository contains the LeetCode problems I've solved while learning Data S
 | [0011-container-with-most-water](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0179-largest-number](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0179-largest-number) |
+| [0316-remove-duplicate-letters](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/0316-remove-duplicate-letters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mukeshfromayodhya/LeetCode-solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Backtracking
 |  |
